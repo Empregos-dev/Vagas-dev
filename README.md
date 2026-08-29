@@ -10,3 +10,5 @@
   https://github.com/Empregos-dev/Vagas-dev/issues
   
 </div>
+
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/Empregos-dev/Vagas-dev). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
